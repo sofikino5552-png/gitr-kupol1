@@ -1,0 +1,261 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2FA629A888B8A410E3883F76 /* Купол.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63E928AA36A70C15A798846 /* Купол.swift */; };
+		63907E109B0FD291098319DF /* Пульт.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD2F8837DD7F1E722C5C1AD /* Пульт.swift */; };
+		21F014600F9764450997AAE1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3F2EB5EA165F822D281E797 /* Assets.xcassets */; };
+		020C594475C4F9669152E8C5 /* Объём.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B558ED7B2A2DB4A59FA90C /* Объём.swift */; };
+		241DADBFAAE23A755F951134 /* Сцена.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40856DF70B98A469B56A64EC /* Сцена.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DC3946EE4CAC56E9BC7D2EE1 /* GITRDome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GITRDome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E63E928AA36A70C15A798846 /* Купол.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Купол.swift"; sourceTree = "<group>"; };
+		9FD2F8837DD7F1E722C5C1AD /* Пульт.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Пульт.swift"; sourceTree = "<group>"; };
+		B3F2EB5EA165F822D281E797 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		545344C95E10A1B435E9AE2B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		76B558ED7B2A2DB4A59FA90C /* Объём.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Объём.swift"; sourceTree = "<group>"; };
+		40856DF70B98A469B56A64EC /* Сцена.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Сцена.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1DDBF81619F8649E2F39AD58 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C7129F74FDA36154F5E6C66B = {
+			isa = PBXGroup;
+			children = (
+				3FB21D329DD3EE4C29354F69 /* GITRDome */,
+				CEF7421B64ED58B4535C3F38 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FB21D329DD3EE4C29354F69 /* GITRDome */ = {
+			isa = PBXGroup;
+			children = (
+				D968E0D55072415D77BB9E23 /* Sources */,
+				B3F2EB5EA165F822D281E797 /* Assets.xcassets */,
+				545344C95E10A1B435E9AE2B /* Info.plist */,
+			);
+			path = GITRDome;
+			sourceTree = "<group>";
+		};
+		D968E0D55072415D77BB9E23 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E63E928AA36A70C15A798846 /* Купол.swift */,
+				9FD2F8837DD7F1E722C5C1AD /* Пульт.swift */,
+				76B558ED7B2A2DB4A59FA90C /* Объём.swift */,
+				40856DF70B98A469B56A64EC /* Сцена.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		CEF7421B64ED58B4535C3F38 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC3946EE4CAC56E9BC7D2EE1 /* GITRDome.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B770FBE692E4AD51435ECD87 /* GITRDome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18072D632FC50C10FB6CD94C /* Build configuration list for PBXNativeTarget "GITRDome" */;
+			buildPhases = (
+				30BAEB95564CD2546329B192 /* Sources */,
+				1DDBF81619F8649E2F39AD58 /* Frameworks */,
+				F0C51CCDCAD555BFB4421CB8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GITRDome;
+			productName = GITRDome;
+			productReference = DC3946EE4CAC56E9BC7D2EE1 /* GITRDome.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E3D02579F5C7DABE004CB047 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					B770FBE692E4AD51435ECD87 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = BF5C0E5F2796008C5BBA401C /* Build configuration list for PBXProject "GITRDome" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = C7129F74FDA36154F5E6C66B;
+			productRefGroup = CEF7421B64ED58B4535C3F38 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B770FBE692E4AD51435ECD87 /* GITRDome */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F0C51CCDCAD555BFB4421CB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21F014600F9764450997AAE1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30BAEB95564CD2546329B192 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FA629A888B8A410E3883F76 /* Купол.swift in Sources */,
+				63907E109B0FD291098319DF /* Пульт.swift in Sources */,
+				020C594475C4F9669152E8C5 /* Объём.swift in Sources */,
+				241DADBFAAE23A755F951134 /* Сцена.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0E6C8593D2618FA0192C9078 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C492C85DF3E0E47AE2C44F6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F799B6C19D718A879F3C672C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GITRDome/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.gitr.kupol;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		475D81CF727AF2030111E72A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GITRDome/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.gitr.kupol;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BF5C0E5F2796008C5BBA401C /* Build configuration list for PBXProject "GITRDome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E6C8593D2618FA0192C9078 /* Debug */,
+				C492C85DF3E0E47AE2C44F6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		18072D632FC50C10FB6CD94C /* Build configuration list for PBXNativeTarget "GITRDome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F799B6C19D718A879F3C672C /* Debug */,
+				475D81CF727AF2030111E72A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = E3D02579F5C7DABE004CB047 /* Project object */;
+}
