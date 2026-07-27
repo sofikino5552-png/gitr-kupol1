@@ -1,0 +1,51 @@
+name: собрать купол
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ipa:
+    runs-on: macos-26
+
+    steps:
+      - name: Взять исходники
+        uses: actions/checkout@v4
+
+      - name: Показать, чем собираем
+        run: |
+          xcodebuild -version
+
+      - name: Собрать без подписи
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project GITRDome.xcodeproj \
+            -scheme GITRDome \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            build
+
+      - name: Завернуть в .ipa
+        run: |
+          APP="build/Build/Products/Release-iphoneos/GITRDome.app"
+          if [ ! -d "$APP" ]; then
+            echo "Приложение не собралось — причина выше в журнале."
+            ls -R build/Build/Products || true
+            exit 1
+          fi
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry "GITR-Kupol.ipa" Payload
+          ls -lh "GITR-Kupol.ipa"
+
+      - name: Выложить результат
+        uses: actions/upload-artifact@v4
+        with:
+          name: GITR-Kupol-ipa
+          path: GITR-Kupol.ipa
+          retention-days: 14
